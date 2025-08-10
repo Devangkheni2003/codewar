@@ -1,0 +1,279 @@
+/* .w3-main {
+  transition: margin-left 0s;
+  min-width: 330px;
+}
+
+.w3-light-grey,
+.w3-hover-light-grey:hover,
+.w3-light-gray,
+.w3-hover-light-gray:hover {
+  color: #000 !important;
+  background-color: #f1f1f1 !important;
+}
+
+.w3-white,
+.w3-hover-white:hover {
+  color: #000 !important;
+  background-color: #fff !important;
+}
+
+#main {
+  padding: 16px 32px 32px 32px;
+  border-right: 1px solid #f1f1f1;
+}
+
+.w3-col,
+.w3-half,
+.w3-third,
+.w3-twothird,
+.w3-threequarter,
+.w3-quarter {
+  float: left;
+  width: 100%;
+}
+
+#midcontentadcontainer,
+#mainLeaderboard {
+  text-align: center;
+  margin-left: -16px;
+  margin-right: -16px;
+}
+
+#mainLeaderboard {
+  height: 105px;
+}
+
+.title h1 {
+  font-size: 42px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-weight: 400;
+}
+
+div {
+  display: block;
+}
+
+.nextprev a.w3-right,
+.nextprev a.w3-left {
+  background-color: #04aa6d;
+  color: #ffffff;
+  border-color: #04aa6d;
+}
+
+.w3-info {
+  background-color: #d9eee1;
+  border-left: none;
+  padding: 32px;
+  margin: 24px;
+  margin-left: -32px;
+  margin-right: -32px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+p {
+  font-size: 15px;
+}
+
+.w3-info .w3-btn {
+  background-color: #04aa6d;
+  border-radius: 5px;
+}
+
+.w3-right {
+  float: right !important;
+}
+
+.w3-margin-bottom {
+  margin-bottom: 16px !important;
+}
+
+.body {
+  font-family: Verdana, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.nextprev a {
+  font-size: 18px;
+  font-family: "Source Sans Pro", sans-serif;
+  padding-left: 19px;
+  padding-right: 19px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+.intro {
+  font-size: 16px;
+}
+
+.w3-example p,
+.w3-info p,
+.w3-note p,
+.w3-warning p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+.w3-btn,
+.w3-button {
+  border: none;
+  display: inline-block;
+  padding: 8px 16px;
+  vertical-align: middle;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  background-color: inherit;
+  text-align: center;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.w3-example {
+  background-color: #e7e9eb;
+  border-radius: 5px;
+  padding: 0.01em 16px;
+  margin: 20px 0;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12) !important;
+}
+
+.w3-example {
+  padding: 8px 20px;
+  margin: 24px -20px;
+  box-shadow: none !important;
+}
+
+.w3-code,
+w3-codeline {
+  font-size: 15px;
+}
+
+.w3-code {
+  border-left: 4px solid #04aa6d;
+}
+
+.w3-section,
+.w3-code {
+  margin-top: 16px !important;
+  margin-bottom: 16px !important;
+}
+
+.w3-code {
+  width: auto;
+  background-color: #fff;
+  color: #000;
+  padding: 8px 12px;
+  border-left: 4px solid #4caf50;
+  word-wrap: break-word;
+}
+
+.w3-code,
+.w3-codespan {
+  font-family: Consolas, Menlo, "courier new", monospace;
+}
+
+.w3-btn,
+.w3-btn:link,
+.w3-btn:visited {
+  color: #ffffff;
+  background-color: #4caf50;
+}
+
+.w3-example .w3-btn,
+.w3-example .ws-btn {
+  background-color: #04aa6d !important;
+  border-radius: 5px;
+  font-size: 17px;
+  font-family: "Source Sans Pro", sans-serif;
+  padding: 6px 18px;
+}
+
+.w3-sidebar {
+  height: 100%;
+  width: 230px;
+  background-color: #fff;
+  position: fixed !important;
+  z-index: 1;
+  overflow: auto;
+}
+
+#leftmenuinner {
+  padding-top: 87px;
+}
+
+#leftmenuinner {
+  position: fixed;
+  top: -1px;
+  padding-bottom: 0;
+  height: 100%;
+  width: 250px;
+  background-color: transparent;
+}
+
+#leftmenuinnerinner {
+  height: 100%;
+  width: 100%;
+  background-color: #E7E9EB;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  padding-top: 20px;
+}
+
+#sidenav h2 {
+  font-size: 21px;
+  padding-left: 16px;
+  margin: -4px 0 4px 0;
+  width: 204px;
+}
+
+.ref_overview,
+.tut_overview {
+  display: none;
+  margin-left: 10px;
+  background-color: #ddd;
+  line-height: 1.8em;
+}
+
+#sidenav a.active {
+  background-color: #04AA6D !important;
+  color: #ffffff !important;
+}
+
+#sidenav a {
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-decoration: none;
+  display: block;
+  padding: 2px 1px 1px 16px;
+}
+
+.body {
+  font-family: Verdana, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+#top-nav-bar>#pagetop {
+  position: absolute;
+  padding: 0;
+  height: 56px;
+  top: 0;
+  left: 0;
+  width: 100%;
+} */
+
+.active_tutorial {
+  background-color: dark;
+  background: #03cffc;
+  border: 2px solid darkcyan;
+}

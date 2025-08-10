@@ -1,0 +1,194 @@
+
+
+
+.btn:hover {
+  background: #378E5A;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+#phone {
+  width: 320px;
+  /* height: 614px; */
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #F7F7F7;
+  border-radius: 25px;
+  color: black;
+}
+
+#phone-btn {
+  background: #E4E4E4;
+}
+
+#phone-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 90%;
+}
+
+#phone-screen {
+  width: 90%;
+  height: 85%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border-radius: 10px;
+  animation: show 1s;
+}
+
+
+#menu {
+  width: 10%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#title {
+  width: 80%;
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+#settings {
+  position: relative;
+  width: 10%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#settings svg {
+  stroke: #687B87;
+}
+
+#settings span {
+  position: absolute;
+  right: 5px;
+  top: 3px;
+  width: 5px;
+  height: 5px;
+  background: #44B973;
+  border-radius: 90%;
+}
+
+#content {
+  position: relative;
+  height: 94%;
+  padding: 25px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#avatar {
+  margin: 20px 0 0 0;
+  border-radius: 90%;
+}
+
+#avatar-svg {
+  position: absolute;
+  top: 24px;
+  transform: rotate(150deg);
+}
+
+#user-name {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 30px 0 0 0;
+  color: black;
+}
+
+#user-profession {
+  font-size: 18px;
+  font-weight: lighter;
+  margin: 3px 0 0 0;
+  color: black;
+}
+
+#user-general-values {
+  margin: 30px 0 0 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+#user-general-values p {
+  width: 30%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#user-general-values p span:nth-child(1) {
+  font-size: 22px;
+  font-weight: bold;
+  color: #378E5A;
+}
+
+#user-general-values p span:nth-child(2) {
+  font-size: 15px;
+  font-weight: lighter;
+  margin: 3px 0 0 0;
+}
+
+.line {
+  width: 1px;
+  height: 60%;
+  margin: 0 20px;
+  background-color: #BCBCBC;
+}
+
+#group-btn {
+  width: 100%;
+  margin: 30px 0 0 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+#follow-btn {
+  margin-right: 5px;
+}
+
+#message-btn {
+  margin-left: 5px;
+}
+
+#socials {
+  width: 100%;
+  position: relative;
+  margin: 20px 0 0 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+#socials svg path {
+  fill: #687B87;
+}
+
+.edit_profile_body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Jost', sans-serif;
+}
